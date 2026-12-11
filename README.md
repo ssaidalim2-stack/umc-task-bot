@@ -193,7 +193,7 @@ Vercel пересоберёт автоматически.
 | `send_message` | написать сотруднику от имени бота |
 
 Подключение:
-1. Сгенерируй секрет (например, на [passwordsgenerator.net](https://passwordsgenerator.net), 32+ символа без спецсимволов)
+1. Придумай секрет — 32+ латинских букв и цифр (удобно взять из генератора паролей в iPhone/1Password)
    и добавь его в **Vercel → Settings → Environment Variables** как `MCP_SECRET` → **Redeploy**.
 2. В Claude: **Settings → Connectors → Add custom connector**, адрес
    `https://<твой-проект>.vercel.app/mcp/<MCP_SECRET>`. Коннектор появится и в Duet.
