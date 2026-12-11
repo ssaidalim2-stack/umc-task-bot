@@ -15,6 +15,15 @@
     },
     "api/cron.ts": {
       "maxDuration": 60
+    },
+    "api/mcp.ts": {
+      "maxDuration": 30
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/mcp/:key",
+      "destination": "/api/mcp?key=:key"
+    }
+  ]
 }
